@@ -1,0 +1,11 @@
+version: "3.9"
+services:
+  db:
+    image: mysql:8.0
+    container_name: MYSQL
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: 123456
+    ports:
+      - "3307:3306"
