@@ -13,11 +13,11 @@ fi
 echo "Migrating Database..."
 
 # Uncompress Dist
-cd /app/uiq/www/api/ && tar -xzvf dist.tar.gz
+cd /app/ProjetoLearning/www/api/ && tar -xzvf dist.tar.gz
 
 # Build Docker images
 echo "Building Docker Images..."
-cd /app/uiq/
+cd /app/ProjetoLearning/
 ./docker/production-build.sh
 
 # Run containers for the first time
